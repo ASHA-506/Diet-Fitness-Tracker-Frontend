@@ -55,7 +55,7 @@ const weekday = now.toLocaleDateString('en-US', { weekday: 'long' });
 
 const formattedDate = `${day}-${month}-${year} ${weekday}`;
 const [todayMeals, setTodayMeals] = useState([]);
-const todayDate = now.toLocaleDateString('en-US')
+const todayDate = `${month}/${day}/${year}`
 
  const [open, setOpen] = React.useState(false);
  const [selectedImg, setSelectedImg] = React.useState('');

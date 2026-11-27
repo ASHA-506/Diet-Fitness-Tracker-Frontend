@@ -2,7 +2,7 @@ import axios from "axios";
 
 const instance = axios.create({
   baseURL: "https://diet-fitness-tracker-server-2.onrender.com",
-  timeout: 5000,
+//   timeout: 5000,
 });
 
 //global error handling

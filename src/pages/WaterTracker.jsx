@@ -22,8 +22,8 @@ const data = [
 ];
 
 const userId = localStorage.getItem("userId");
+const today = `${month}/${day}/${year}`
 
-const today = new Date().toLocaleDateString('en-US');
 // Fetch today's water intake when the page loads
   useEffect(() => {
     const fetchTodayWater = async () => {
